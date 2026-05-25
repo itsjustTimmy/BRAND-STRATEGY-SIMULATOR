@@ -1,0 +1,6 @@
+{
+  "name": "Brand Strategy Simulator",
+  "description": "An interactive brand alignment and business strategy simulator based on the GOKE framework, balancing Brand (positioning), Person (founder), and Money (finances).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
